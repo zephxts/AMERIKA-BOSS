@@ -31,11 +31,9 @@ const MAX_RETRIES        = 3;                   // tentativas antes de desistir
 const RETRY_DELAY_MS     = 5 * 1000;            // espera 5s entre tentativas
 
 const client = new Client({
-  intents: [
-    GatewayIntentBits.Guilds,
-    GatewayIntentBits.GuildMessages,
-    GatewayIntentBits.MessageContent,
-  ],
+  // Só Guilds: necessário para o bot enxergar os canais. O bot apenas envia
+  // mensagens, então não precisa de GuildMessages nem MessageContent (privilegiada).
+  intents: [GatewayIntentBits.Guilds],
 });
 
 // ─────────────────────────────────────────────
