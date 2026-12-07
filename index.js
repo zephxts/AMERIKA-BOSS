@@ -21,6 +21,7 @@ const CHANNEL_IDS        = [
   "1516779491391963216",                                    // servidor 2
   "1512375638781202432",                                    // servidor 3
   "1530016618975858748",                                    // servidor 4
+  "1579516925829185688",                                    // servidor 5 (novo)
 ];
 const BOSS_URL           = "https://www.l2amerika.com/?page=boss-status";
 const CHECK_INTERVAL_MS  = 60 * 1000;          // varredura a cada 60s
